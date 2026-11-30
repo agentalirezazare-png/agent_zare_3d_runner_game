@@ -1,3 +1,13 @@
+## [2.5.3] - 2026-12-01
+- Added four recurring obstacle-pattern signatures: traffic rush, cone slalom, barrier gate, and mixed double-beat.
+- Pattern weighting now evolves by career sector, with richer combinations introduced in the later sectors.
+- Advanced staggered hazards remain confined to blocked lanes; the selected safe lane and reachable-lane checks are preserved.
+- Kept the existing speed curve, collision geometry, jump/brake physics, controls, scoring, and recovery-row cadence unchanged.
+- Python 3.13 `py_compile` passed; Windows PyInstaller 6.22.3 build completed successfully.
+- Desktop EXE: `C:\\Users\\Dell\\OneDrive\\Desktop\\AgentZare_GalacticRunner_2_5_3.exe` (27,242,080 bytes).
+- Desktop EXE SHA-256: `DB8C9F4AF26514641B25E5713CB2A97C4B866222877B9633620845BB57887B9A`.
+- Manual gameplay validation of late-sector difficulty, obstacle readability, and fairness remains pending.
+
 ## [2.5.2] - 2026-12-01
 - Refined mobile touch controls with explicit jump-button pressed feedback and a stronger brake pressed pulse.
 - Jump control now has distinct ready and cooldown/airborne visual states, including a muted unavailable appearance.
