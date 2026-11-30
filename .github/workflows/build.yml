@@ -1,4 +1,4 @@
-name: Build EXE
+name: Build Agent Zare Galactic Runner
 
 on:
   push:
@@ -12,48 +12,37 @@ permissions:
 jobs:
   build:
     runs-on: windows-latest
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
-
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
-          python-version: "3.10"
+          python-version: "3.13"
           cache: "pip"
           cache-dependency-path: requirements.txt
-
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
-
-      - name: Compile-check game source
+      - name: Compile-check current source
         run: |
-          python -m py_compile agent_zare_3d_runner_cinematic_2_38.py
-
-      - name: Build with PyInstaller
+          python -m py_compile agent_zare_3d_runner_cinematic_2_43.py
+      - name: Build Windows executable
         run: |
-          pyinstaller --clean build.spec
-
-      - name: Verify executable
+          python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_43.spec
+      - name: Verify executable and calculate SHA-256
         shell: pwsh
         run: |
-          $exe = "dist/AgentZare_GalacticRunner_2_38.exe"
-          if (-not (Test-Path $exe)) {
-            throw "Build output not found: $exe"
-          }
+          $exe = "dist/AgentZare_GalacticRunner_2_43.exe"
+          if (-not (Test-Path $exe)) { throw "Build output not found: $exe" }
           $item = Get-Item $exe
-          if ($item.Length -lt 1MB) {
-            throw "Build output is unexpectedly small: $($item.Length) bytes"
-          }
+          if ($item.Length -lt 1MB) { throw "Build output is unexpectedly small: $($item.Length) bytes" }
           Get-FileHash $exe -Algorithm SHA256
-
       - name: Upload executable artifact
         uses: actions/upload-artifact@v5
         with:
-          name: AgentZare-EXE-2.38
-          path: dist/AgentZare_GalacticRunner_2_38.exe
+          name: AgentZare-EXE-2.43
+          path: dist/AgentZare_GalacticRunner_2_43.exe
           if-no-files-found: error
           retention-days: 14
