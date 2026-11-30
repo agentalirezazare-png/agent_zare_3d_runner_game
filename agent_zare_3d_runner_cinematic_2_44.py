@@ -1224,7 +1224,9 @@ class Game:
                 airborne_clear = e["kind"] in ("rock", "car", "cone") and self.jump_z > 43
                 if e["kind"] == "barrier" and self.jump_z > 68:
                     airborne_clear = True
-                if airborne_clear and e["kind"] in ("rock", "car", "cone", "barrier") and not e.get("jump_scored"):
+                if (airborne_clear and e["kind"] in ("rock", "car", "cone", "barrier")
+                        and abs(e["lat"] - self.lat) < HIT[e["kind"]] + 0.18
+                        and not e.get("jump_scored")):
                     self.jump_chain += 1
                     self.jump_chain_timer = 180
                     jump_points = 35 + min(self.jump_chain - 1, 5) * 15
