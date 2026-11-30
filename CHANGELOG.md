@@ -1,3 +1,13 @@
+## [2.5.2] - 2026-12-01
+- Refined mobile touch controls with explicit jump-button pressed feedback and a stronger brake pressed pulse.
+- Jump control now has distinct ready and cooldown/airborne visual states, including a muted unavailable appearance.
+- Tightened brake and jump touch hitboxes to match the visible circular controls, reducing accidental jump activation from the former broad lower-right screen region.
+- Preserved keyboard controls, jump physics, braking behavior, scoring, obstacle timing, and gameplay balance.
+- Python `py_compile` passed and Windows PyInstaller build completed successfully (exit code 0).
+- Desktop EXE: `C:\\Users\\Dell\\OneDrive\\Desktop\\AgentZare_GalacticRunner_2_5_2.exe` (27,242,253 bytes).
+- Desktop EXE SHA-256: `DF86DDB02E768604E8EF2DDB254C959D613544F876F154921CC226E748E38F7B`.
+- Manual touch-device validation and FPS comparison are pending.
+
 ## [2.5.1] - 2026-12-01
 - Added a new illuminated Persian direction sign reading «سه‌راه افسریه» in the distant city skyline, positioned between the MOTEL and SARA storefront signs.
 - Reused the existing right-to-left Persian shaping and scaling path so the lettering remains legible without introducing garbled glyphs.
