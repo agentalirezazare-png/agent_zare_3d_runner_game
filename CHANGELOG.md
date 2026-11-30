@@ -2,7 +2,9 @@
 - Added context-aware HUD notification colors for sector clears, route events, event completions, perfect jumps, near misses, nitro activation, achievements, and mission rewards.
 - Route-event notices use distinct meteor, nebula, and energy colors; sector-clear notices inherit the current sector palette.
 - No gameplay physics, collision geometry, obstacle timing, or scoring values changed.
-- Automated compile/build verification and manual desktop validation are pending.
+- Python compile-check and Windows EXE build completed successfully (exit code 0).
+- Desktop EXE SHA-256: `9C66E333ECB2FE49B43C1A2F8E763673BAAB002022F713C34C5FA527164DA914`.
+- Manual HUD readability check: user confirmed the 2.49 notifications are OK.
 
 ## [2.48] - 2026-12-01
 - Added six distinct career-sector visual identities: ion blue, emerald, solar gold, plasma orange, magenta, and cosmic violet.
