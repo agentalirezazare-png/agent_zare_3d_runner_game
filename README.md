@@ -1,51 +1,43 @@
 # Agent Zare Galactic Runner
 
-A Python/Pygame motorcycle endless-runner project with a pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, and procedural engine/effect audio.
+A Python/Pygame motorcycle endless runner with pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, and procedural engine/effect audio.
 
-## Current source
+## Current release source
 
-- **Version:** 2.38
-- **Main file:** `agent_zare_3d_runner_cinematic_2_38.py`
-- **Build recipe:** `AgentZare_GalacticRunner_2_38.spec`
-- **Version patch:** `patch_2_38.py`
+- **Version:** 2.43
+- **Main source:** `agent_zare_3d_runner_cinematic_2_43.py`
+- **PyInstaller spec:** `AgentZare_GalacticRunner_2_43.spec`
+- **Executable artifact:** `AgentZare_GalacticRunner_2_43.exe`
 
 ## Requirements
 
-- Python 3.10 or newer
-- Pygame
-- arabic-reshaper
-- python-bidi
-- PyInstaller (only if building a Windows executable)
+- Python 3.10+
+- pygame 2.6+
+- arabic-reshaper 3.x
+- python-bidi 0.6+
+- PyInstaller 6.x (Windows executable builds only)
 
-Install the dependencies:
+Install dependencies:
 
 ```bash
-python -m pip install pygame arabic-reshaper python-bidi
+python -m pip install -r requirements.txt
 ```
 
 ## Run from source
 
-From the repository directory:
-
 ```bash
-python agent_zare_3d_runner_cinematic_2_38.py
+python agent_zare_3d_runner_cinematic_2_43.py
 ```
 
-## Build a Windows executable
-
-Install PyInstaller:
+## Build on Windows
 
 ```bash
-python -m pip install pyinstaller
+python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_43.spec
 ```
 
-Then build:
+The spec is repository-portable and has no developer-specific absolute font path. Sign rendering uses Unicode-capable system fonts with fallback handling.
 
-```bash
-pyinstaller --clean --noconfirm AgentZare_GalacticRunner_2_38.spec
-```
-
-The checked-in spec currently includes a machine-specific font data path (`C:/Users/Dell/Downloads/Persian_Fonts`). If that folder is not present on your computer, edit the `datas` entry in the spec before building, or remove it if you do not need bundled external fonts.
+GitHub Actions compile-checks the source, builds the Windows executable, verifies the output and SHA-256, and uploads the EXE as a workflow artifact.
 
 ## Controls
 
@@ -63,14 +55,12 @@ Touch controls are also supported.
 
 ## Save data
 
-Career progress is stored in the user's application data directory under:
+Career progress is stored under:
 
 `%APPDATA%/AgentZareGalacticRunner/career_profile.json`
 
 The game may also create a local best-score file beside the source/executable.
 
-## Notes
+## Versioning and testing
 
-- This repository stores the Python source and build-related files; it does not currently include a packaged EXE.
-- Keep versioned source files side by side when publishing future releases so earlier builds remain available.
-- The project uses procedural audio and does not require external music or sound files.
+Versioned source files and their build specs are retained side by side to preserve prior releases. CI success verifies compilation and packaging; it does not replace manual gameplay, audio, or target-device testing.
