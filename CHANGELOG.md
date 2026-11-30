@@ -1,5 +1,3 @@
-# Changelog
-
 ## [2.44] - 2026-11-30
 - Added Perfect Jump scoring: clean airborne clears award bonus points and build a timed Air Streak.
 - Added clear on-screen Air Streak feedback and a dedicated reward callout for successful jumps.
