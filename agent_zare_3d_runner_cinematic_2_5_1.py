@@ -881,7 +881,7 @@ class Game:
                 self.spawn_cactus(random.uniform(40, FAR))
         self.ents.append(ent("sign", -1.25, 700, brand="agent"))
         self.ents.append(ent("sign", 1.25, 1120, brand="saray"))
-        self.ents.append(ent("sign", -1.25, 930, brand="afsa"))
+        self.ents.append(ent("sign", -1.25, 1580, brand="afsa"))
         self.ents.append(ent("gantry", 0.0, 1900, brand=OVERHEAD_SEQUENCE[0]))
 
     @property
@@ -2301,7 +2301,7 @@ class Game:
                     (358, 176, 78, 24, (245, 55, 105), "MOTEL"),
                     (220, 238, 54, 20, (255, 178, 55), "24H"),
                     (112, 145, 132, 27, (245, 185, 55), "SARA"),
-                    (248, 278, 166, 28, (70, 215, 170), "AFSARIYEH"),
+                    (238, 160, 112, 27, (255, 62, 78), "AFSARIYEH"),
                 )
                 for nx, ny, nw, nh, nc, label in neon_specs:
                     glow = tuple(int(c * (0.28 + 0.34 * neon_level) * pulse) for c in nc)
