@@ -1,3 +1,10 @@
+## [2.5.4] - 2026-12-01
+- Replaced the single-sector progress bar with a six-segment career tracker.
+- Completed sectors remain filled, the active sector fills progressively, and upcoming sectors stay inactive.
+- Kept the existing HUD footprint, sector colors, gameplay logic, controls, physics, and scoring unchanged.
+- Python 3.13 syntax validation passed; Windows PyInstaller build in progress at release preparation.
+- Manual visual validation of the new HUD remains pending.
+
 ## [2.5.3] - 2026-12-01
 - Added four recurring obstacle-pattern signatures: traffic rush, cone slalom, barrier gate, and mixed double-beat.
 - Pattern weighting now evolves by career sector, with richer combinations introduced in the later sectors.
