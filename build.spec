@@ -5,7 +5,7 @@ a = Analysis(
     ['agent_zare_3d_runner_cinematic_2_38.py'],
     pathex=[],
     binaries=[],
-    datas=[('C:/Users/Dell/Downloads/Persian_Fonts', 'Persian_Fonts')],
+    datas=[],
     hiddenimports=['arabic_reshaper', 'bidi.algorithm'],
     hookspath=[],
     hooksconfig={},
