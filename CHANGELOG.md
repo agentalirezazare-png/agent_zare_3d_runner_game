@@ -2,8 +2,10 @@
 - Replaced the single-sector progress bar with a six-segment career tracker.
 - Completed sectors remain filled, the active sector fills progressively, and upcoming sectors stay inactive.
 - Kept the existing HUD footprint, sector colors, gameplay logic, controls, physics, and scoring unchanged.
-- Python 3.13 syntax validation passed; Windows PyInstaller build in progress at release preparation.
-- Manual visual validation of the new HUD remains pending.
+- Python 3.13 `py_compile` passed; Windows PyInstaller 6.22.3 build completed successfully.
+- Desktop EXE: `C:\\Users\\Dell\\OneDrive\\Desktop\\AgentZare_GalacticRunner_2_5_4.exe` (27,241,958 bytes).
+- Desktop EXE SHA-256: `9C3EE8D2BB5DE07EEC7E52C9E2D4211782F9DE404C1F5F70AE5AD028821C7E90`.
+- EXE launched on the Windows desktop and both observed processes reported `Responding=True`; manual visual confirmation of the HUD remains pending.
 
 ## [2.5.3] - 2026-12-01
 - Added four recurring obstacle-pattern signatures: traffic rush, cone slalom, barrier gate, and mixed double-beat.
