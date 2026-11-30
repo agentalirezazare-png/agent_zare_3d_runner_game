@@ -37,4 +37,3 @@ exe = EXE(
     entitlements_file=None,
 )
 
-[executed on device: DESKTOP-SH6Q82J (12ab8d92-1c24-4925-8315-894375ef6cd0)]
