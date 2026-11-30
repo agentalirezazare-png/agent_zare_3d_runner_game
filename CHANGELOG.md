@@ -2,7 +2,10 @@
 - Added six distinct career-sector visual identities: ion blue, emerald, solar gold, plasma orange, magenta, and cosmic violet.
 - Sector accents now coordinate the horizon haze, road-edge glow, reflective guardrail studs, curve warning boards, and roadside lamps.
 - Added a preallocated translucent horizon layer; the new visuals do not change collision geometry, obstacle timing, or difficulty balance.
-- Manual gameplay validation remains pending; compile/build and CI checks will be recorded after completion.
+- Fixed a guardrail-rendering initialization issue found during first launch; recompiled, rebuilt, and relaunched successfully.
+- Local Windows EXE copied to the desktop and startup process confirmed responsive. Local SHA-256: `BE0A4E0DB7A1F1FA86C66566505B0FB503A4FA83289971E42B32A069DFF283BF`.
+- GitHub Actions run `46515845983` completed successfully: compile-check, Windows EXE build, SHA-256 verification, and artifact upload. CI EXE SHA-256: `8CCC842C036F5A6A12E71054B55B0FF67D776BBAE4902F0B4D6043C28D60D6B1`.
+- Manual visual/gameplay validation of all six sector transitions remains pending.
 
 ## [2.47] - 2026-12-01
 - Added timed route events: Meteor Shower, Nebula Fog, and Energy Field.
