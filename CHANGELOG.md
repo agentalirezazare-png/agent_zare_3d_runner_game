@@ -3,7 +3,9 @@
 - Meteor Shower adds non-colliding cinematic streaks; Nebula Fog adds a subtle atmospheric overlay and slight speed reduction; Energy Field adds animated traces and a modest speed increase.
 - Survive a complete event to earn a completion bonus; events are distance-spaced and do not introduce unavoidable collision hazards.
 - Reused preallocated overlay surfaces to keep event rendering lightweight.
-- Local source compile-check passed. Windows EXE build and manual gameplay validation are in progress.
+- Local `py_compile` and PyInstaller Windows EXE build succeeded; the 2.47 executable was copied to the desktop and its process launch was confirmed. Local EXE SHA-256: `896887A5E89EEA93C259979EB5340C7124A71704659F45A323EFE4EC465E44ED`.
+- GitHub Actions run `46514594805` completed successfully, including compile-check, Windows EXE packaging, SHA-256 verification, and artifact upload. CI EXE SHA-256: `BDE6489E4E94E22441FD34EB56BEFE6C4C986175C207BE79A06177BFFFA1F035`.
+- Manual gameplay validation of all three route events remains pending.
 
 > Manual testing is required to confirm event readability, event timing, and performance on the target desktop.
 
