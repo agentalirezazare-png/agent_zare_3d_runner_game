@@ -1,13 +1,13 @@
 # Agent Zare Galactic Runner
 
-A Python/Pygame motorcycle endless runner with pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, procedural engine/effect audio, perfect-jump scoring, staggered multi-lane hazards, a three-lane tactical threat radar, adaptive lane-pressure AI, and timed dynamic route events.
+A Python/Pygame motorcycle endless runner with pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, procedural engine/effect audio, perfect-jump scoring, staggered multi-lane hazards, a three-lane tactical threat radar, adaptive lane-pressure AI, and timed dynamic route events, and six visually distinct sector identities.
 
 ## Current release source
 
-- **Version:** 2.47
-- **Main source:** `agent_zare_3d_runner_cinematic_2_47.py`
-- **PyInstaller spec:** `AgentZare_GalacticRunner_2_47.spec`
-- **Executable artifact:** `AgentZare_GalacticRunner_2_47.exe`
+- **Version:** 2.48
+- **Main source:** `agent_zare_3d_runner_cinematic_2_48.py`
+- **PyInstaller spec:** `AgentZare_GalacticRunner_2_48.spec`
+- **Executable artifact:** `AgentZare_GalacticRunner_2_48.exe`
 
 ## Requirements
 
@@ -26,13 +26,13 @@ python -m pip install -r requirements.txt
 ## Run from source
 
 ```bash
-python agent_zare_3d_runner_cinematic_2_47.py
+python agent_zare_3d_runner_cinematic_2_48.py
 ```
 
 ## Build on Windows
 
 ```bash
-python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_47.spec
+python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_48.spec
 ```
 
 The spec is repository-portable and has no developer-specific absolute font path. Sign rendering uses Unicode-capable system fonts with fallback handling.
@@ -52,6 +52,10 @@ GitHub Actions compile-checks the source, builds the Windows executable, verifie
 - **S:** open the Pilot Upgrade Store from the main menu
 
 Touch controls are also supported.
+
+## Sector identities
+
+Each of the six career sectors has its own accent palette, horizon haze, road-edge glow, guardrail markers, and roadside lamps. Visual changes do not alter collision geometry or hazard timing.
 
 ## Route events
 
