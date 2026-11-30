@@ -1,4 +1,4 @@
-# Runtime and build dependencies for Agent Zare Galactic Runner 2.38
+# Runtime and build dependencies for Agent Zare Galactic Runner 2.43
 pygame>=2.6.1,<3
 arabic-reshaper>=3.0.0,<4
 python-bidi>=0.6.0,<1
