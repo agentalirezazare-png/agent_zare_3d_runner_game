@@ -27,14 +27,14 @@ jobs:
           python -m pip install -r requirements.txt
       - name: Compile-check current source
         run: |
-          python -m py_compile agent_zare_3d_runner_cinematic_2_49.py
+          python -m py_compile agent_zare_3d_runner_cinematic_2_5_1.py
       - name: Build Windows executable
         run: |
-          python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_49.spec
+          python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_5_1.spec
       - name: Verify executable and calculate SHA-256
         shell: pwsh
         run: |
-          $exe = "dist/AgentZare_GalacticRunner_2_49.exe"
+          $exe = "dist/AgentZare_GalacticRunner_2_5_1.exe"
           if (-not (Test-Path $exe)) { throw "Build output not found: $exe" }
           $item = Get-Item $exe
           if ($item.Length -lt 1MB) { throw "Build output is unexpectedly small: $($item.Length) bytes" }
@@ -42,7 +42,7 @@ jobs:
       - name: Upload executable artifact
         uses: actions/upload-artifact@v5
         with:
-          name: AgentZare-EXE-2.49
-          path: dist/AgentZare_GalacticRunner_2_49.exe
+          name: AgentZare-EXE-2.5.1
+          path: dist/AgentZare_GalacticRunner_2_5_1.exe
           if-no-files-found: error
           retention-days: 14
