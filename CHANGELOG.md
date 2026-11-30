@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.44] - 2026-11-30
+- Added Perfect Jump scoring: clean airborne clears award bonus points and build a timed Air Streak.
+- Added clear on-screen Air Streak feedback and a dedicated reward callout for successful jumps.
+- Expanded advanced-sector staggered obstacle patterns, including occasional multi-lane follow-up hazards while preserving a reachable safe lane.
+- Local Windows build succeeded with Python 3.13, Pygame 2.6.1 and PyInstaller; `py_compile` passed.
+- Local EXE size: 27,236,374 bytes. SHA-256: `2688490D9460473A899B7186FBDA31BE2275A98AC25AD432EAF7CC226B02D967`.
+
+> Manual gameplay testing of jump rewards, high-difficulty obstacle fairness, and target-device performance is pending.
+
 ## [2.43] - 2026-11-30
 - Reworked overhead gantry boards to use a single large, high-contrast brand line and remove tiny perspective subtitles.
 - Corrected Persian neon sign source strings with explicit Unicode escapes, including the Afsariyeh label.
