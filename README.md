@@ -1,13 +1,13 @@
 # Agent Zare Galactic Runner
 
-A Python/Pygame motorcycle endless runner with pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, procedural engine/effect audio, perfect-jump scoring, staggered multi-lane hazards, a three-lane tactical threat radar, and adaptive lane-pressure AI.
+A Python/Pygame motorcycle endless runner with pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, procedural engine/effect audio, perfect-jump scoring, staggered multi-lane hazards, a three-lane tactical threat radar, adaptive lane-pressure AI, and timed dynamic route events.
 
 ## Current release source
 
-- **Version:** 2.46
-- **Main source:** `agent_zare_3d_runner_cinematic_2_46.py`
-- **PyInstaller spec:** `AgentZare_GalacticRunner_2_46.spec`
-- **Executable artifact:** `AgentZare_GalacticRunner_2_46.exe`
+- **Version:** 2.47
+- **Main source:** `agent_zare_3d_runner_cinematic_2_47.py`
+- **PyInstaller spec:** `AgentZare_GalacticRunner_2_47.spec`
+- **Executable artifact:** `AgentZare_GalacticRunner_2_47.exe`
 
 ## Requirements
 
@@ -26,13 +26,13 @@ python -m pip install -r requirements.txt
 ## Run from source
 
 ```bash
-python agent_zare_3d_runner_cinematic_2_46.py
+python agent_zare_3d_runner_cinematic_2_47.py
 ```
 
 ## Build on Windows
 
 ```bash
-python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_46.spec
+python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_47.spec
 ```
 
 The spec is repository-portable and has no developer-specific absolute font path. Sign rendering uses Unicode-capable system fonts with fallback handling.
@@ -52,6 +52,14 @@ GitHub Actions compile-checks the source, builds the Windows executable, verifie
 - **S:** open the Pilot Upgrade Store from the main menu
 
 Touch controls are also supported.
+
+## Route events
+
+- **Meteor Shower:** cinematic meteor streaks; visual-only and non-colliding.
+- **Nebula Fog:** temporary atmospheric haze and a slight speed reduction.
+- **Energy Field:** animated energy traces and a modest speed increase.
+
+Survive each timed event to earn a completion bonus. Events are spaced apart and do not add collision hazards.
 
 ## Save data
 
