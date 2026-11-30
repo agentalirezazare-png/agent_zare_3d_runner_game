@@ -1,3 +1,9 @@
+## [2.48] - 2026-12-01
+- Added six distinct career-sector visual identities: ion blue, emerald, solar gold, plasma orange, magenta, and cosmic violet.
+- Sector accents now coordinate the horizon haze, road-edge glow, reflective guardrail studs, curve warning boards, and roadside lamps.
+- Added a preallocated translucent horizon layer; the new visuals do not change collision geometry, obstacle timing, or difficulty balance.
+- Manual gameplay validation remains pending; compile/build and CI checks will be recorded after completion.
+
 ## [2.47] - 2026-12-01
 - Added timed route events: Meteor Shower, Nebula Fog, and Energy Field.
 - Meteor Shower adds non-colliding cinematic streaks; Nebula Fog adds a subtle atmospheric overlay and slight speed reduction; Energy Field adds animated traces and a modest speed increase.
