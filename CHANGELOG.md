@@ -1,3 +1,9 @@
+## [2.5.1] - 2026-12-01
+- Added a new illuminated Persian direction sign reading «سه‌راه افسریه» in the distant city skyline, positioned between the MOTEL and SARA storefront signs.
+- Reused the existing right-to-left Persian shaping and scaling path so the lettering remains legible without introducing garbled glyphs.
+- No gameplay physics, collision geometry, obstacle timing, or scoring values changed.
+- Automated compile/build and manual in-game visual validation are pending.
+
 ## [2.49] - 2026-12-01
 - Added context-aware HUD notification colors for sector clears, route events, event completions, perfect jumps, near misses, nitro activation, achievements, and mission rewards.
 - Route-event notices use distinct meteor, nebula, and energy colors; sector-clear notices inherit the current sector palette.
