@@ -27,7 +27,7 @@ jobs:
         
     - name: Build with PyInstaller
       run: |
-        pyinstaller AgentZare_GalacticRunner_2.38.spec
+        pyinstaller build.spec
         
     - name: Upload Artifact
       uses: actions/upload-artifact@v4
