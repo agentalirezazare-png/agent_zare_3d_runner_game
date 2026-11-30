@@ -690,7 +690,6 @@ def make_neon_persian_label(value):
 NEON_PERSIAN_LABELS = {
     "SARA": make_neon_persian_label("\u0633\u0631\u0627\u06cc \u0627\u06cc\u0631\u0627\u0646\u06cc"),
     "AFSARIYEH": make_neon_persian_label("\u0633\u0647\u200c\u0631\u0627\u0647 \u0627\u0641\u0633\u0631\u06cc\u0647"),
-    "AFSA_SIGN": make_neon_persian_label("\u0633\u0647\u200c\u0631\u0627\u0647 \u0627\u0641\u0633\u0631\u06cc\u0647"),
 }
 
 def make_ad_board(title, subtitle, accent):
@@ -882,7 +881,7 @@ class Game:
                 self.spawn_cactus(random.uniform(40, FAR))
         self.ents.append(ent("sign", -1.25, 700, brand="agent"))
         self.ents.append(ent("sign", 1.25, 1120, brand="saray"))
-        self.ents.append(ent("sign", -1.25, 1580, brand="afsa"))
+        self.ents.append(ent("sign", -1.25, 930, brand="afsa"))
         self.ents.append(ent("gantry", 0.0, 1900, brand=OVERHEAD_SEQUENCE[0]))
 
     @property
@@ -2300,8 +2299,6 @@ class Game:
                 neon_specs = (
                     (28, 206, 66, 23, (40, 205, 235), "CAFE"),
                     (358, 176, 78, 24, (245, 55, 105), "MOTEL"),
-                    # New distant Persian direction sign sits visually between MOTEL and SARA.
-                    (250, 144, 96, 27, (255, 62, 78), "AFSA_SIGN"),
                     (220, 238, 54, 20, (255, 178, 55), "24H"),
                     (112, 145, 132, 27, (245, 185, 55), "SARA"),
                     (248, 278, 166, 28, (70, 215, 170), "AFSARIYEH"),
