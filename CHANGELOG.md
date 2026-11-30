@@ -5,7 +5,7 @@
 - Corrected Persian neon sign source strings with explicit Unicode escapes, including the Afsariyeh label.
 - Made the PyInstaller spec portable by removing a developer-machine-specific font directory dependency.
 - Built locally with Python 3.13, Pygame 2.6.1 and PyInstaller; compile check and EXE packaging succeeded.
-- Local Windows EXE SHA-256: `C20F5F365F602BAC62F0E638E9B97BC3FDE60F3D75D9E661D27288E16D13ABCE`.
+- Local Windows EXE SHA-256: `A928D3AEE54326BCE12C389D0068BD3CEAC5CF050B67DB107C3B953B7B312B13`.
 
 > Manual gameplay and visual validation of the revised overhead signs are still pending.
 
