@@ -2,7 +2,11 @@
 - Added a new illuminated Persian direction sign reading «سه‌راه افسریه» in the distant city skyline, positioned between the MOTEL and SARA storefront signs.
 - Reused the existing right-to-left Persian shaping and scaling path so the lettering remains legible without introducing garbled glyphs.
 - No gameplay physics, collision geometry, obstacle timing, or scoring values changed.
-- Automated compile/build and manual in-game visual validation are pending.
+- Python `py_compile` and local Windows PyInstaller build completed successfully (exit code 0).
+- Desktop EXE: `C:\\Users\\Dell\\OneDrive\\Desktop\\AgentZare_GalacticRunner_2_5_1.exe` (27,238,909 bytes).
+- Desktop EXE SHA-256: `C815C73E4E97D7FEFF283293A61E8D6B7CE3B20402AD88BFA711D2FDAC222268`.
+- GitHub Actions run `46531086630` completed successfully; artifact `AgentZare-EXE-2.5.1` uploaded.
+- Manual in-game visual validation of the new distant sign is pending.
 
 ## [2.49] - 2026-12-01
 - Added context-aware HUD notification colors for sector clears, route events, event completions, perfect jumps, near misses, nitro activation, achievements, and mission rewards.
