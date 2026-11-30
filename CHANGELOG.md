@@ -1,3 +1,11 @@
+## [2.46] - 2026-12-01
+- Added adaptive lane-pressure AI that tracks the rider's recent lane preference with a short-decay memory.
+- Obstacle lane selection now uses weighted sampling to challenge repeated lane-camping while preserving a reachable safe route.
+- Advanced staggered hazard combos scale modestly with observed camping pressure; no fixed lane is permanently targeted.
+- Local source compile-check passed. Windows EXE build and manual gameplay validation are in progress.
+
+> Manual testing is required to confirm the new adaptive patterns feel varied, readable, and fair across all six difficulty sectors.
+
 ## [2.44] - 2026-11-30
 - Added Perfect Jump scoring: clean airborne clears award bonus points and build a timed Air Streak.
 - Added clear on-screen Air Streak feedback and a dedicated reward callout for successful jumps.
