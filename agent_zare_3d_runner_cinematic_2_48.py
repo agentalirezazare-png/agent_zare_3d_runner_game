@@ -1540,6 +1540,7 @@ class Game:
 
     def draw_guardrails(self):
         # Perspective rails follow the road spline; posts are sparse to keep FPS stable.
+        sector_accent = SECTOR_ACCENTS[self.stage - 1]
         phase = self.travel % 190
         for side in (-1, 1):
             pts = []
@@ -1584,7 +1585,6 @@ class Game:
                 bw, bh = max(5, int(34 * sd)), max(5, int(24 * sd))
                 board = pygame.Rect(int(sx - bw/2), int(sy - 48*sd - bh), bw, bh)
                 pygame.draw.rect(canvas, (30, 35, 44), board, border_radius=max(1, int(3*sd)))
-                sector_accent = SECTOR_ACCENTS[self.stage - 1]
                 pygame.draw.rect(canvas, sector_accent, board, max(1, int(2*sd)),
                                  border_radius=max(1, int(3*sd)))
                 # Arrow direction anticipates the curve instead of remaining decorative.
