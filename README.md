@@ -1,13 +1,13 @@
 # Agent Zare Galactic Runner
 
-A Python/Pygame motorcycle endless runner with pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, and procedural engine/effect audio.
+A Python/Pygame motorcycle endless runner with pseudo-3D road perspective, progressive difficulty, career records, missions, upgrades, Persian roadside signage, procedural engine/effect audio, perfect-jump scoring, and staggered multi-lane hazards.
 
 ## Current release source
 
-- **Version:** 2.43
-- **Main source:** `agent_zare_3d_runner_cinematic_2_43.py`
-- **PyInstaller spec:** `AgentZare_GalacticRunner_2_43.spec`
-- **Executable artifact:** `AgentZare_GalacticRunner_2_43.exe`
+- **Version:** 2.44
+- **Main source:** `agent_zare_3d_runner_cinematic_2_44.py`
+- **PyInstaller spec:** `AgentZare_GalacticRunner_2_44.spec`
+- **Executable artifact:** `AgentZare_GalacticRunner_2_44.exe`
 
 ## Requirements
 
@@ -26,13 +26,13 @@ python -m pip install -r requirements.txt
 ## Run from source
 
 ```bash
-python agent_zare_3d_runner_cinematic_2_43.py
+python agent_zare_3d_runner_cinematic_2_44.py
 ```
 
 ## Build on Windows
 
 ```bash
-python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_43.spec
+python -m PyInstaller --clean --noconfirm AgentZare_GalacticRunner_2_44.spec
 ```
 
 The spec is repository-portable and has no developer-specific absolute font path. Sign rendering uses Unicode-capable system fonts with fallback handling.
